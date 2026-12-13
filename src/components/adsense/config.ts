@@ -21,8 +21,8 @@ export interface AdSenseConfig {
 }
 
 export const ADSENSE_CONFIG: AdSenseConfig = {
-  enabled: false,
-  publisherId: "",
+  enabled: true,
+  publisherId: "ca-pub-9967218548609891",
   consentEnabled: true,
   slots: {
     leaderboard: "",
