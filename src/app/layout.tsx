@@ -43,6 +43,7 @@ export default function RootLayout({
     >
       <head>
         <meta name="google-adsense-account" content="ca-pub-9967218548609891" />
+        <meta name="p:domain_verify" content="03d385283f0d94a05a94694901e4692e" />
         {/* AdSense script is referenced here conceptually; the client component below injects it once enabled. */}
       </head>
       <body className="min-h-full flex flex-col antialiased">
