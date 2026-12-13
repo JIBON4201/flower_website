@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     siteName: "Visual Gallery",
     type: "website",
   },
+  icons: {
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+  },
 }
 
 export default function RootLayout({
