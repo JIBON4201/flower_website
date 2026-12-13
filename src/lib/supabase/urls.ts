@@ -3,11 +3,15 @@ import type { Database } from "@/types/database"
 export const GALLERY_BUCKET = "gallery"
 
 export function getSupabasePublicUrl(path: string): string {
-  const base = process.env.NEXT_PUBLIC_SUPABASE_URL?.replace(/\/$/, "")
-  if (!base) {
+  const base =
+    process.env.NEXT_PUBLIC_SUPABASE_URL ??
+    process.env.SUPABASE_URL ??
+    undefined
+  const cleaned = base?.replace(/\/$/, "")
+  if (!cleaned) {
     throw new Error("Missing NEXT_PUBLIC_SUPABASE_URL environment variable")
   }
-  return `${base}/storage/v1/object/public/gallery/${path}`
+  return `${cleaned}/storage/v1/object/public/gallery/${path}`
 }
 
 export function getSiteUrl(): string {
