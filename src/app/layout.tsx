@@ -42,6 +42,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
+        <meta name="google-adsense-account" content="ca-pub-9967218548609891" />
         {/* AdSense script is referenced here conceptually; the client component below injects it once enabled. */}
       </head>
       <body className="min-h-full flex flex-col antialiased">
